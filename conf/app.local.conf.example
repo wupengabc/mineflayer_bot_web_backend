@@ -1,0 +1,6 @@
+# Copy this file to app.local.conf and fill in the deployment database details.
+database_host = 127.0.0.1
+database_port = 3306
+database_name = mineflayer
+database_user = root
+database_password = change-me

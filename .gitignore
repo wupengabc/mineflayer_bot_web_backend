@@ -1,0 +1,17 @@
+# Build outputs
+/api_server.exe
+/api_server
+/tmp/
+
+# IDE metadata
+/.idea/
+/.vscode/
+
+# Runtime uploads
+/upload/
+
+# Local configuration and secrets
+/conf/app.local.conf
+/.env
+/.env.*
+!.env.example
